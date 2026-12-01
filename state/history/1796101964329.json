@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": 1796101964329,
+  "channel": "stable",
+  "generatedAt": "2026-12-01T05:12:44Z",
+  "release": {
+    "tag": "v0.9.11",
+    "version": "0.9.11",
+    "build": "1796100944",
+    "minimumSystemVersion": "15.0",
+    "publishedAt": "2026-12-01T05:12:28Z",
+    "releaseNotes": "- 本机 SOCKS5 共享现在支持 UDP，使用 QUIC、HTTP/3 或其他 UDP 流量的应用可以继续通过 XDial 连接。\n- 优化网络切换时的本机代理连接处理，减少旧连接残留导致的新连接失败，并让正在切换的 UDP 连接更快回到可用状态。\n- 加强 SOCKS5 UDP 数据校验，拒绝分片、无效端口和异常域名，降低本机代理入口被错误数据干扰的风险。",
+    "archiveURL": "https://github.com/xindong/XDial/releases/download/v0.9.11/XDial-v0.9.11.zip",
+    "archiveSize": 57725196,
+    "archiveSHA256": "2efade0110a017be234a224b60dbb09648d186e03162ddad7aca6d54cf6ffb25"
+  }
+}
