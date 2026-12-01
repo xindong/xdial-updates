@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": 1796133398218,
+  "channel": "stable",
+  "generatedAt": "2026-12-01T13:56:38Z",
+  "release": {
+    "tag": "v0.9.12",
+    "version": "0.9.12",
+    "build": "1796131916",
+    "minimumSystemVersion": "15.0",
+    "publishedAt": "2026-12-01T13:56:17Z",
+    "releaseNotes": "- 修复部分 Mac 首次启动时后台更新服务没有成功注册的问题。系统现在能正确识别尚未登记的服务状态，应用更新后的自动恢复流程可以正常准备就绪。\n- 改进后台更新服务注册失败时的处理和记录，重复注册不会造成错误，遇到异常时更容易定位原因。",
+    "archiveURL": "https://github.com/xindong/XDial/releases/download/v0.9.12/XDial-v0.9.12.zip",
+    "archiveSize": 57725292,
+    "archiveSHA256": "4e43cb52b8c88cc8cb0f26fbeab56c6e75300696fc6dcc99f9335184620d7780"
+  }
+}
