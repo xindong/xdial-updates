@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": 1794832132105,
+  "revision": 1796090973227,
   "channel": "stable",
-  "generatedAt": "2026-11-16T12:28:52Z",
+  "generatedAt": "2026-12-01T02:09:33Z",
   "release": {
-    "tag": "v0.9.8",
-    "version": "0.9.8",
-    "build": "1794829568",
+    "tag": "v0.9.9",
+    "version": "0.9.9",
+    "build": "1796090117",
     "minimumSystemVersion": "15.0",
-    "publishedAt": "2026-11-16T12:28:37Z",
-    "releaseNotes": "- XDial 改由 XD Entertainment 签名和公证，之后的版本都从公司的更新地址自动更新。\n- 这一版换了新的应用身份，不会自动替换之前装的 XDial。已经装过的话，先在旧版里退出并卸载（不要勾选删除数据），再安装这一版，原来的配置会保留。",
-    "archiveURL": "https://github.com/xindong/XDial/releases/download/v0.9.8/XDial-v0.9.8.zip",
-    "archiveSize": 56387430,
-    "archiveSHA256": "28d0e554bd7cd6f07bd30d09c42a445d02df40a067b965c08025282e5758260e"
+    "publishedAt": "2026-12-01T02:09:17Z",
+    "releaseNotes": "- 新增“我的云主机”设置，可以从 Mac 配置并管理自己的 Linux 服务器作为线路；也可以直接退出已连接的账号。\n- 支持用 Mac 快捷指令连接、断开、切换场景和读取当前状态，快捷指令会等待连接启动结果再继续。\n- 网络短暂中断、系统更新或线路切换后更容易自动恢复，AnyConnect 的临时网络错误也会按情况重试，并补充了更清楚的连接和诊断提示。\n- 改进透明代理对 UDP 和 TCP 流量的处理：直连局域网、链路本地地址和不同目标之间的路由更准确，同时减少回环连接卡住、丢包和并发目标互相影响的情况。\n- 优化场景路由与 DNS 处理，移动和桌面线路在多种网络环境下选择路径更稳定；预置场景升级也会尽量保留用户已经改过的设置。",
+    "archiveURL": "https://github.com/xindong/XDial/releases/download/v0.9.9/XDial-v0.9.9.zip",
+    "archiveSize": 57690425,
+    "archiveSHA256": "0e6386dfe787d6e25a2c4f3f83bf0bb3332b661dbab1c2956f5e4de2471380fe"
   }
 }
