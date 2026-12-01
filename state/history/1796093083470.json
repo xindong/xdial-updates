@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": 1796093083470,
+  "channel": "stable",
+  "generatedAt": "2026-12-01T02:44:43Z",
+  "release": {
+    "tag": "v0.9.10",
+    "version": "0.9.10",
+    "build": "1796092363",
+    "minimumSystemVersion": "15.0",
+    "publishedAt": "2026-12-01T02:44:27Z",
+    "releaseNotes": "- 修复网络连接启动或切换时可能让整台 Mac 断网、连接一直卡住的问题。\n- 升级后会自动清理旧版本留下的连接设置，尽快恢复正常上网；重新打开 XDial 或系统重启后，仍会按之前的连接意图自动恢复。\n- 增加防回归检查，降低透明代理相关改动再次造成启动死锁的风险。",
+    "archiveURL": "https://github.com/xindong/XDial/releases/download/v0.9.10/XDial-v0.9.10.zip",
+    "archiveSize": 57691280,
+    "archiveSHA256": "babb4fa126f7cedd767dd9e660f50131e19ce0383941ffb6a13975b829d21ec7"
+  }
+}
