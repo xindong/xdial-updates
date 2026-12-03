@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastRevision": 1796267313060,
-  "highestPublishedVersion": "0.9.13",
+  "lastRevision": 1796309237964,
+  "highestPublishedVersion": "0.9.14",
   "releases": {
     "v0.9.8": {
       "version": "0.9.8",
@@ -37,6 +37,12 @@
       "version": "0.9.13",
       "archiveSHA256": "5de4eff527731bf8880e11be92310dd5379c1d8348b5b6fbb5cf60d1916d072d",
       "publishedRevision": 1796267313060,
+      "status": "published"
+    },
+    "v0.9.14": {
+      "version": "0.9.14",
+      "archiveSHA256": "a68b1b56dfdcb219546ae026563b8a0f7267c7e02c0c16169bb13f3c0a9afc56",
+      "publishedRevision": 1796309237964,
       "status": "published"
     }
   },
