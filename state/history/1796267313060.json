@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": 1796267313060,
+  "channel": "stable",
+  "generatedAt": "2026-12-03T03:08:33Z",
+  "release": {
+    "tag": "v0.9.13",
+    "version": "0.9.13",
+    "build": "1796266321",
+    "minimumSystemVersion": "15.0",
+    "publishedAt": "2026-12-03T03:08:17Z",
+    "releaseNotes": "- 修复 XDial 与 Tailscale 等 VPN 同时运行时可能出现的连接问题。走直连规则的连接和 DNS 查询会沿用 macOS 为目标选定的网络路径，改善 VPN 内网和 MagicDNS 的访问。\n- 修复 XDial 接管其他 VPN 自身流量后可能导致的转发循环，让 VPN 隧道可以继续正常收发数据。\n- 改进默认网络路径变更后的自动恢复。VPN 退出全局接管后，即使旧网络接口仍然存在，XDial 也能在自动切换失败后尝试恢复连接。",
+    "archiveURL": "https://github.com/xindong/XDial/releases/download/v0.9.13/XDial-v0.9.13.zip",
+    "archiveSize": 57729933,
+    "archiveSHA256": "5de4eff527731bf8880e11be92310dd5379c1d8348b5b6fbb5cf60d1916d072d"
+  }
+}
