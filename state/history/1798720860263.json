@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": 1798720860263,
+  "channel": "stable",
+  "generatedAt": "2026-12-31T12:41:00Z",
+  "release": {
+    "tag": "v0.9.15",
+    "version": "0.9.15",
+    "build": "1798720095",
+    "minimumSystemVersion": "15.0",
+    "publishedAt": "2026-12-31T12:40:42Z",
+    "releaseNotes": "- 连接期间，线路连续测速失败时，菜单栏和拨盘会提醒，并列出异常线路。你可以直接点击「重新测速」，线路恢复后提示会清除。\n- 开启「意外断线与重连时通知」后，XDial 会在意外断线及自动重连成功时提醒。自动选场景也会说明当前网络的判断结果，以及何时会保留原来的选择。\n- 改进 AnyConnect 断线恢复。重连时优先恢复已有会话，减少重新登录的次数。停用的规则也不会再阻止 VPN 连接。\n- 改进 iCloud 配置同步，避免初始默认配置覆盖云端已有的自定义配置。修复取消拖动后设置列表仍停留在排序状态的问题。\n- 修复部分 Shadowsocks 链接导入失败，以及 Surge 配置中带引号的密码被错误解析的问题。改善远程规则更新的稳定性。",
+    "archiveURL": "https://github.com/xindong/XDial/releases/download/v0.9.15/XDial-v0.9.15.zip",
+    "archiveSize": 61041212,
+    "archiveSHA256": "9b31623d922a77fb607e77d0bdf888d98b778e3963ee98c85bf0b05cbc6cfb27"
+  }
+}
