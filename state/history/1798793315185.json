@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "revision": 1798793315185,
+  "channel": "stable",
+  "generatedAt": "2027-01-01T08:48:35Z",
+  "release": {
+    "tag": "v0.9.17",
+    "version": "0.9.17",
+    "build": "1798792523",
+    "minimumSystemVersion": "15.0",
+    "publishedAt": "2027-01-01T08:48:20Z",
+    "releaseNotes": "- 修复部分使用 WebSocket、gRPC 或 TLS 的 VMess、Trojan 节点导入订阅后丢失这些设置、因而连不上的问题。已经导入的节点需要更新订阅或重新导入后才会生效。\n- Clash 订阅和 sing-box 配置现在支持带 obfs 或 v2ray-plugin 插件的 Shadowsocks 节点。订阅里用到其他插件或不支持的插件参数的节点不会导入。\n- 订阅里暂不支持的节点（例如 VLESS、Hysteria2）不再悄悄消失，导入时会列出哪些节点没有导入。\n- 导出配置时，WebSocket 路径里带的密钥类参数会一并去掉，避免分享时泄露；导入方需要自行补填。",
+    "archiveURL": "https://github.com/xindong/XDial/releases/download/v0.9.17/XDial-v0.9.17.zip",
+    "archiveSize": 61086790,
+    "archiveSHA256": "58ce33afeb7284a670965467dcb14ad5384a601f0a845db7035d98e8b5fabe15"
+  }
+}
