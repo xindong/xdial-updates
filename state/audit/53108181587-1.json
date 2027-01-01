@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "operation": "publish",
+  "releaseTag": "v0.9.16",
+  "requestId": "bea48e36e03d454cbd4255a73bd4a6ed",
+  "runId": "53108181587",
+  "runAttempt": "1",
+  "recordedAt": "2027-01-01T07:40:17Z",
+  "result": "updated",
+  "feedRevisionBefore": 1798720860263,
+  "feedRevisionAfter": 1798789217613,
+  "ledgerChanged": true
+}
